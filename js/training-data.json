@@ -1,0 +1,52 @@
+{
+    "sessions": [
+        {
+            "id": "VR-20260721-150624",
+            "reportId": "R-20260721-150624",
+            "traineeId": "GUEST-20260721150624",
+            "traineeName": "Guest",
+            "employeeId": "Guest",
+            "isGuest": true,
+            "department": "Safety",
+            "scenario": "Kitchen Fire",
+            "fireClass": "Class K",
+            "difficulty": "Medium",
+            "selectedExtinguisher": "Water",
+            "correctExtinguisher": false,
+            "result": "Fail",
+            "finalScore": 35,
+            "passScore": 10,
+            "responseTime": 14.5,
+            "totalTime": 23.200000762939454,
+            "sprayTime": 7.699999809265137,
+            "aimedSprayTime": 4.0,
+            "completedAt": "2026-07-21 15:06",
+            "mistakes": "Water extinguisher selected for a kitchen oil fire.",
+            "recommendation": "Water is unsafe for this kitchen oil fire because it can spread the fire. Retake the scenario and choose Wet Chemical."
+        },
+        {
+            "id": "VR-20260721-155021",
+            "reportId": "R-20260721-155021",
+            "traineeId": "EMP-10009",
+            "traineeName": "ISSA",
+            "employeeId": "10009",
+            "isGuest": false,
+            "department": "Safety",
+            "scenario": "Kitchen Fire",
+            "fireClass": "Class K",
+            "difficulty": "Medium",
+            "selectedExtinguisher": "Wet Chemical",
+            "correctExtinguisher": true,
+            "result": "Pass",
+            "finalScore": 91,
+            "passScore": 40,
+            "responseTime": 15.899999618530274,
+            "totalTime": 23.100000381469728,
+            "sprayTime": 6.300000190734863,
+            "aimedSprayTime": 6.0,
+            "completedAt": "2026-07-21 15:50",
+            "mistakes": "",
+            "recommendation": "Correct selection. Wet Chemical is suitable for kitchen oil fires. Keep practicing quick response and steady aiming."
+        }
+    ]
+}
