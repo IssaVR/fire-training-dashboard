@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fire Training Hub</title>
+  <meta name="description" content="BUAD Fire Training Hub — VR Fire Safety Training Platform">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    /* Set language + direction before paint to avoid a flash of LTR. */
+    (function () {
+      try {
+        var l = localStorage.getItem('fth_lang') || 'en';
+        var h = document.documentElement;
+        h.setAttribute('lang', l);
+        h.setAttribute('dir', l === 'ar' ? 'rtl' : 'ltr');
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body data-page="sessions" class="bg-navy-900">
+  <div id="app"></div>
+
+  <script src="js/vendor/chart.umd.min.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/training-data.js"></script>
+  <script src="js/training-data-adapter.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/table.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pages/sessions.js"></script>
+</body>
+</html>
